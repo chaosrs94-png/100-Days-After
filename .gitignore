@@ -1,0 +1,18 @@
+# Rojo / Roblox
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+sourcemap.json
+
+# Tooling
+Packages/
+ServerPackages/
+.aftman/
+.vscode/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
